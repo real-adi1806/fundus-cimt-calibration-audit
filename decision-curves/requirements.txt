@@ -1,0 +1,9 @@
+# The versions this script was last run with (12 Nov 2026, Python 3.14.7). The rest of the
+# repository pins its own versions in ../requirements.txt; this folder adds pytest.
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pytest==9.2.0
+lifelines==0.30.0  # only for one cross-check in tests/test_netbenefit.py
