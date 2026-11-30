@@ -231,8 +231,8 @@ def cal_slope(y, p):
 
 def ece(y, p, bins=10):
     """Expected calibration error, equal count bins. Stable sort, so tied predictions
-    keep their input order and the value is the same on every machine (this matches
-    the calibration-shift package)."""
+    keep their input order and the value is the same on every machine. The calibration-shift package
+    reproduces it with ties="split"; its default keeps tied predictions in one bin."""
     n = len(y)
     if n < bins * 2:
         bins = max(2, n // 5)

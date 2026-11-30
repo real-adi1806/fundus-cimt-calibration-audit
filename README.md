@@ -103,7 +103,9 @@ The expected calibration error on 300 patients has an interval too. Both
 models' ECE of 0.1995 and 0.1991 come with a bootstrap 95% interval of
 [0.1611, 0.2457] and [0.1611, 0.2451] (2,000 draws, the audit's own `ece()` and
 seed), printed by `src/c_sweep.py`. So the ECE is somewhere between about
-0.16 and 0.25.
+0.16 and 0.25. These ECEs use equal-count bins with a stable sort, so tied predictions
+keep their input order. The calibration-shift package keeps tied predictions in one bin by default
+and gives 0.1992 for model A; its `ties="split"` option reproduces 0.1995.
 
 On that run, the whole result file and the re-derivation and extra-analysis
 outputs were identical to `expected-output/`, the console output differed only
