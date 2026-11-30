@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Krishnan"
     given-names: "Adithya"
+    orcid: "https://orcid.org/0009-0009-5657-8227"
 version: "0.1.0"
 date-released: "2026-10-07"
 license: MIT
